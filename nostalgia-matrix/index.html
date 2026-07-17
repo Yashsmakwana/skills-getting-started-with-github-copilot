@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ NOSTALGIA MATRIX ✨</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Matrix rain background -->
+    <div class="matrix-background" id="matrixBg"></div>
+    
+    <!-- Header with rotating neon title -->
+    <header class="neon-header">
+        <h1 class="glitch-text">✨ NOSTALGIA MATRIX ✨</h1>
+        <p class="blink-text">Welcome to the year 2003</p>
+        <p class="typewriter">You have entered the digital carnival...</p>
+    </header>
+
+    <!-- Navigation with glowing hover effects -->
+    <nav class="neon-nav">
+        <a href="#home" class="nav-button">HOME</a>
+        <a href="#about" class="nav-button">ABOUT</a>
+        <a href="#gallery" class="nav-button">GALLERY</a>
+        <a href="#contact" class="nav-button">CONTACT</a>
+    </nav>
+
+    <!-- Main content with chaotic layout -->
+    <main class="matrix-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2 class="hero-title rainbow-text">WELCOME TO THE VIBE</h2>
+                <p class="hero-text">This is not your typical website...</p>
+                <button class="shiny-button" onclick="triggerRainbow()">🎨 CLICK ME 🎨</button>
+            </div>
+            <div class="spinning-cube"></div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <h2 class="section-title neon-cyan">ABOUT THIS CHAOS</h2>
+            <div class="about-content">
+                <div class="about-box box-pink">
+                    <h3>NEON VIBES</h3>
+                    <p>Glowing effects and impossible colors</p>
+                </div>
+                <div class="about-box box-green">
+                    <h3>PURE CHAOS</h3>
+                    <p>Animations that never stop moving</p>
+                </div>
+                <div class="about-box box-orange">
+                    <h3>NOSTALGIA FUEL</h3>
+                    <p>Take me back to 2003 right now</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+            <h2 class="section-title neon-pink">GALLERY OF WONDERS</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item item-1">🌈 COOL</div>
+                <div class="gallery-item item-2">⚡ RADICAL</div>
+                <div class="gallery-item item-3">💫 AWESOME</div>
+                <div class="gallery-item item-4">🔥 EPIC</div>
+                <div class="gallery-item item-5">🎸 ROCK</div>
+                <div class="gallery-item item-6">🚀 BLAST</div>
+            </div>
+            <div class="construction-sign">
+                🚧 MORE CONTENT COMING SOON 🚧
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <h2 class="section-title neon-green">SIGN THE GUESTBOOK</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Your Name" class="form-input" required>
+                <textarea placeholder="Your Message" class="form-input" rows="4" required></textarea>
+                <button type="submit" class="submit-button">✉️ SEND MESSAGE ✉️</button>
+            </form>
+        </section>
+
+        <!-- Marquee Footer -->
+        <marquee class="retro-marquee">
+            🌈 WELCOME TO THE 2000s 🌈 ENJOY YOUR STAY 🌈 DON'T FORGET TO SIGN THE GUESTBOOK 🌈 WE LOVE YOU 🌈
+        </marquee>
+    </main>
+
+    <!-- Loading Spinner -->
+    <div class="loading-overlay" id="loadingOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

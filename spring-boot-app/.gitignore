@@ -1,0 +1,34 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Dependencies
+.m2/
+
+# Build
+.gradle/
+build/
+
+# Spring Boot
+*.log
+logs/
+
+# Others
+.env
+.classpath
+.project
+.settings/
+bin/
+out/
